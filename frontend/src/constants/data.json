@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav Mehta",
+        "email": "aarav.mehta@example.com",
+        "phone": "9876543210"
+    },
+    {
+        "id": 2,
+        "name": "Priya Sharma",
+        "email": "priya.sharma@example.com",
+        "phone": "9123456789"
+    },
+    {
+        "id": 3,
+        "name": "Rohan Gupta",
+        "email": "rohan.gupta@example.com",
+        "phone": "9012345678"
+    },
+    {
+        "id": 4,
+        "name": "Isha Patel",
+        "email": "isha.patel@example.com",
+        "phone": "9988776655"
+    },
+    {
+        "id": 5,
+        "name": "Karan Singh",
+        "email": "karan.singh@example.com",
+        "phone": "9090909090"
+    },
+    {
+        "id": 6,
+        "name": "Neha Verma",
+        "email": "neha.verma@example.com",
+        "phone": "8765432109"
+    },
+    {
+        "id": 7,
+        "name": "Rahul Nair",
+        "email": "rahul.nair@example.com",
+        "phone": "9123098765"
+    },
+    {
+        "id": 8,
+        "name": "Ananya Das",
+        "email": "ananya.das@example.com",
+        "phone": "9345678901"
+    },
+    {
+        "id": 9,
+        "name": "Siddharth Rao",
+        "email": "siddharth.rao@example.com",
+        "phone": "9456789012"
+    },
+    {
+        "id": 10,
+        "name": "Meera Iyer",
+        "email": "meera.iyer@example.com",
+        "phone": "9567890123"
+    },
+    {
+        "id": 11,
+        "name": "Vikram Joshi",
+        "email": "vikram.joshi@example.com",
+        "phone": "9678901234"
+    },
+    {
+        "id": 12,
+        "name": "Tanya Kapoor",
+        "email": "tanya.kapoor@example.com",
+        "phone": "9789012345"
+    },
+    {
+        "id": 13,
+        "name": "Arjun Bhat",
+        "email": "arjun.bhat@example.com",
+        "phone": "9890123456"
+    },
+    {
+        "id": 14,
+        "name": "Diya Chawla",
+        "email": "diya.chawla@example.com",
+        "phone": "9901234567"
+    },
+    {
+        "id": 15,
+        "name": "Manav Sethi",
+        "email": "manav.sethi@example.com",
+        "phone": "9012345601"
+    },
+    {
+        "id": 16,
+        "name": "Sneha Pillai",
+        "email": "sneha.pillai@example.com",
+        "phone": "9023456712"
+    },
+    {
+        "id": 17,
+        "name": "Ritesh Jain",
+        "email": "ritesh.jain@example.com",
+        "phone": "9034567823"
+    },
+    {
+        "id": 18,
+        "name": "Pooja Malhotra",
+        "email": "pooja.malhotra@example.com",
+        "phone": "9045678934"
+    },
+    {
+        "id": 19,
+        "name": "Aditya Khanna",
+        "email": "aditya.khanna@example.com",
+        "phone": "9056789045"
+    },
+    {
+        "id": 20,
+        "name": "Kavya Reddy",
+        "email": "kavya.reddy@example.com",
+        "phone": "9067890156"
+    }
+]
