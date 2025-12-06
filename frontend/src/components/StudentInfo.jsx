@@ -29,12 +29,12 @@ const columns = [
       columnHelper.accessor("name.first", {
         id: "First Name",
         header: "First Name",
-        meta: { isPinned: true },
+        
       }),
       columnHelper.accessor("name.last", {
         id: "Last Name",
         header: "Last Name",
-        meta: { isPinned: true },
+       
       }),
     ],
   },
@@ -71,6 +71,7 @@ export default function StudentInfo() {
   const [data, setData] = React.useState(defaultData);
   const [sorting, setSorting] = React.useState([]);
   const [search, setSearch] = React.useState("");
+  const[pinnedColumns , setPinnedColumns]= React.useState([])
 
   const table = useReactTable({
     data,
@@ -80,7 +81,7 @@ export default function StudentInfo() {
       globalFilter: search,
       columnPinning: {
        
-        left: ["First Name", "Last Name"],
+        left: pinnedColumns
       },
     },
     initialState: { pagination: { pageSize: 5 } },
@@ -113,6 +114,26 @@ export default function StudentInfo() {
       </div>
 
       {/* Table */}
+      <div className="mb-4 flex space-x-2">
+  {table.getAllLeafColumns().map((col) => (
+    <button
+      key={col.id}
+      className={`px-2 py-1 border rounded hover:border-2 hover:border-green-800 hover:bg-green-200 hover:scale-105 hover:cursor-pointer
+         ${
+        pinnedColumns.includes(col.id) ? "bg-green-200" : "bg-gray-100"
+      }`}
+      onClick={() => {
+        setPinnedColumns((prev) =>
+          prev.includes(col.id)
+            ? prev.filter((c) => c !== col.id) // unpin
+            : [...prev, col.id] // pin
+        );
+      }}
+    >
+      {pinnedColumns.includes(col.id) ? `Unpin ${col.id}` : `Pin ${col.id}`}
+    </button>
+  ))}
+</div>
       <div className="overflow-x-auto bg-white shadow-md rounded-lg">
         <table className="min-w-full divide-y divide-gray-200 border border-gray-100">
           <thead className="bg-gray-50">
@@ -239,6 +260,7 @@ export default function StudentInfo() {
           </button>
         </div>
       </div>
+      
     </div>
   );
 }
